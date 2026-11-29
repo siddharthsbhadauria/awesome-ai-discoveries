@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-28T16:36:29Z",
+  "generated_at": "2026-11-29T05:30:15Z",
   "stats": {
-    "total_discoveries": 298,
-    "total_stars": 5260460,
-    "total_stars_formatted": "5,260,460",
+    "total_discoveries": 299,
+    "total_stars": 5260994,
+    "total_stars_formatted": "5,260,994",
     "categories_count": {
+      "MCP & Tools": 15,
       "Agents": 179,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "RAG & Search": 38,
-      "MCP & Tools": 14,
       "Multimodal": 11,
       "Vector DB": 2,
       "Observability": 1
     },
     "languages_count": {
+      "Go": 15,
       "TypeScript": 43,
       "Python": 177,
-      "Go": 14,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
       "C++": 7,
@@ -45,6 +45,16 @@
     "stars_formatted": "109,042"
   },
   "discoveries": [
+    {
+      "date": "2026-11-29",
+      "name": "liliang-cn/cortexdb",
+      "url": "https://github.com/liliang-cn/cortexdb",
+      "language": "Go",
+      "category": "MCP & Tools",
+      "description": "Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file.",
+      "stars": 534,
+      "stars_formatted": "534"
+    },
     {
       "date": "2026-11-28",
       "name": "IncarnaMind/IncarnaMind",

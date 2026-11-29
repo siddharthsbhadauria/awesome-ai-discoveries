@@ -11,7 +11,7 @@ Entries older than the newest 100 move to `archive/` on the 1st of each month. `
 
 <!-- FEATURED_START -->
 ### Project of the week
-The most popular discovery lately: **[openbq-org/OpenBB](https://github.com/openbq-org/OpenBB)**
+The most popular discovery lately: **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)**
 <!-- FEATURED_END -->
 
 ---
@@ -157,3 +157,4 @@ The most popular discovery lately: **[openbq-org/OpenBB](https://github.com/open
 | 2026-11-27 | [Open-Source-Legal/OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) | Python | Agents | The open document intelligence platform for builders and hackers - DMS for the agentic world | ⭐ 1,556 |
 | 2026-11-28 | [IncarnaMind/IncarnaMind](https://github.com/IncarnaMind/IncarnaMind) | TypeScript | Agents | The artifact layer for any agent: what your AI writes, checked against your files. A free, open-source desktop app for macOS, Windows and Linux. Connect Claude Code or another agent, or use your ChatGPT plan, your own key or a local model. Your files in one Library, sorted and searchable, with your meetings. | ⭐ 861 |
 | 2026-11-28 | [SourceWeft/SourceWeft](https://github.com/SourceWeft/SourceWeft) | TypeScript | Agents | Open-source, self-hostable alternative to ChatGPT and NotebookLM — agents, skills, MCP, and cited knowledge in one AI workstation. Your models, your infrastructure. Includes public MCP server and agent skills directories. | ⭐ 597 |
+| 2026-11-29 | [liliang-cn/cortexdb](https://github.com/liliang-cn/cortexdb) | Go | MCP & Tools | Local-first AI agent memory with a knowledge graph, ontology constraints, and traceable reasoning—all in one SQLite file. | ⭐ 534 |
