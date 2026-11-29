@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-11-29T05:30:15Z",
+  "generated_at": "2026-11-29T16:42:27Z",
   "stats": {
-    "total_discoveries": 299,
-    "total_stars": 5260994,
-    "total_stars_formatted": "5,260,994",
+    "total_discoveries": 300,
+    "total_stars": 5263981,
+    "total_stars_formatted": "5,263,981",
     "categories_count": {
+      "RAG & Search": 39,
       "MCP & Tools": 15,
       "Agents": 179,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
-      "RAG & Search": 38,
       "Multimodal": 11,
       "Vector DB": 2,
       "Observability": 1
     },
     "languages_count": {
+      "TypeScript": 44,
       "Go": 15,
-      "TypeScript": 43,
       "Python": 177,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -45,6 +45,16 @@
     "stars_formatted": "109,042"
   },
   "discoveries": [
+    {
+      "date": "2026-11-29",
+      "name": "pingcap/autoflow",
+      "url": "https://github.com/pingcap/autoflow",
+      "language": "TypeScript",
+      "category": "RAG & Search",
+      "description": "pingcap/autoflow is a Graph RAG based and conversational knowledge base tool built with TiDB Serverless Vector Storage. Demo: https://tidb.ai",
+      "stars": 2987,
+      "stars_formatted": "2,987"
+    },
     {
       "date": "2026-11-29",
       "name": "liliang-cn/cortexdb",
