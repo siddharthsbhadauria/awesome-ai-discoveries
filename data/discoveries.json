@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-11-30T06:01:28Z",
+  "generated_at": "2026-11-30T20:46:43Z",
   "stats": {
-    "total_discoveries": 301,
-    "total_stars": 5358898,
-    "total_stars_formatted": "5,358,898",
+    "total_discoveries": 302,
+    "total_stars": 5366459,
+    "total_stars_formatted": "5,366,459",
     "categories_count": {
       "Agents": 180,
+      "Observability": 2,
       "RAG & Search": 39,
       "MCP & Tools": 15,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "Multimodal": 11,
-      "Vector DB": 2,
-      "Observability": 1
+      "Vector DB": 2
     },
     "languages_count": {
       "Go": 16,
+      "Python": 178,
       "TypeScript": 44,
-      "Python": 177,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
       "C++": 7,
@@ -54,6 +54,16 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "stars": 94917,
       "stars_formatted": "94,917"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "traceloop/openllmetry",
+      "url": "https://github.com/traceloop/openllmetry",
+      "language": "Python",
+      "category": "Observability",
+      "description": "Open-source observability for your GenAI or LLM application, based on OpenTelemetry",
+      "stars": 7561,
+      "stars_formatted": "7,561"
     },
     {
       "date": "2026-11-29",
