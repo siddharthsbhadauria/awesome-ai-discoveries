@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29T16:42:27Z",
+  "generated_at": "2026-11-30T06:01:28Z",
   "stats": {
-    "total_discoveries": 300,
-    "total_stars": 5263981,
-    "total_stars_formatted": "5,263,981",
+    "total_discoveries": 301,
+    "total_stars": 5358898,
+    "total_stars_formatted": "5,358,898",
     "categories_count": {
+      "Agents": 180,
       "RAG & Search": 39,
       "MCP & Tools": 15,
-      "Agents": 179,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "Multimodal": 11,
@@ -15,8 +15,8 @@
       "Observability": 1
     },
     "languages_count": {
+      "Go": 16,
       "TypeScript": 44,
-      "Go": 15,
       "Python": 177,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -45,6 +45,16 @@
     "stars_formatted": "109,042"
   },
   "discoveries": [
+    {
+      "date": "2026-11-30",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "language": "Go",
+      "category": "Agents",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": 94917,
+      "stars_formatted": "94,917"
+    },
     {
       "date": "2026-11-29",
       "name": "pingcap/autoflow",
