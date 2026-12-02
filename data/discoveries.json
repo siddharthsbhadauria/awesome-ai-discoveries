@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T14:08:04Z",
+  "generated_at": "2026-12-02T13:31:51Z",
   "stats": {
-    "total_discoveries": 303,
-    "total_stars": 5373117,
-    "total_stars_formatted": "5,373,117",
+    "total_discoveries": 304,
+    "total_stars": 5390097,
+    "total_stars_formatted": "5,390,097",
     "categories_count": {
+      "RAG & Search": 40,
       "Agents": 181,
       "Observability": 2,
-      "RAG & Search": 39,
       "MCP & Tools": 15,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
@@ -15,8 +15,8 @@
       "Vector DB": 2
     },
     "languages_count": {
+      "Go": 17,
       "TypeScript": 45,
-      "Go": 16,
       "Python": 178,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -45,6 +45,16 @@
     "stars_formatted": "109,042"
   },
   "discoveries": [
+    {
+      "date": "2026-12-02",
+      "name": "weaviate/weaviate",
+      "url": "https://github.com/weaviate/weaviate",
+      "language": "Go",
+      "category": "RAG & Search",
+      "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
+      "stars": 16980,
+      "stars_formatted": "16,980"
+    },
     {
       "date": "2026-12-01",
       "name": "genkit-ai/genkit",
