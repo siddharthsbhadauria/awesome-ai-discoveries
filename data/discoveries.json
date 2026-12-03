@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T13:31:51Z",
+  "generated_at": "2026-12-03T17:47:01Z",
   "stats": {
-    "total_discoveries": 304,
-    "total_stars": 5390097,
-    "total_stars_formatted": "5,390,097",
+    "total_discoveries": 305,
+    "total_stars": 5404705,
+    "total_stars_formatted": "5,404,705",
     "categories_count": {
+      "Agents": 182,
       "RAG & Search": 40,
-      "Agents": 181,
       "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
@@ -15,8 +15,8 @@
       "Vector DB": 2
     },
     "languages_count": {
+      "TypeScript": 46,
       "Go": 17,
-      "TypeScript": 45,
       "Python": 178,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -35,16 +35,26 @@
     }
   },
   "featured": {
-    "date": "2026-11-25",
-    "name": "rasbt/LLMs-from-scratch",
-    "url": "https://github.com/rasbt/LLMs-from-scratch",
-    "language": "Jupyter Notebook",
-    "category": "LLM & Frameworks",
-    "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-    "stars": 109042,
-    "stars_formatted": "109,042"
+    "date": "2026-11-30",
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "language": "Go",
+    "category": "Agents",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "stars": 94917,
+    "stars_formatted": "94,917"
   },
   "discoveries": [
+    {
+      "date": "2026-12-03",
+      "name": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "stars": 14608,
+      "stars_formatted": "14,608"
+    },
     {
       "date": "2026-12-02",
       "name": "weaviate/weaviate",
