@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T12:52:20Z",
+  "generated_at": "2026-12-04T22:58:20Z",
   "stats": {
-    "total_discoveries": 306,
-    "total_stars": 5406088,
-    "total_stars_formatted": "5,406,088",
+    "total_discoveries": 307,
+    "total_stars": 5412433,
+    "total_stars_formatted": "5,412,433",
     "categories_count": {
+      "RAG & Search": 41,
       "Agents": 183,
-      "RAG & Search": 40,
       "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
@@ -15,13 +15,13 @@
       "Vector DB": 2
     },
     "languages_count": {
+      "Rust": 25,
       "Python": 179,
       "TypeScript": 46,
       "Go": 17,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
       "C++": 7,
-      "Rust": 24,
       "PHP": 2,
       "Swift": 2,
       "Lean": 2,
@@ -45,6 +45,16 @@
     "stars_formatted": "94,917"
   },
   "discoveries": [
+    {
+      "date": "2026-12-04",
+      "name": "HelixDB/helix-db",
+      "url": "https://github.com/HelixDB/helix-db",
+      "language": "Rust",
+      "category": "RAG & Search",
+      "description": "HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.",
+      "stars": 6345,
+      "stars_formatted": "6,345"
+    },
     {
       "date": "2026-12-04",
       "name": "fancyboi999/ai-engineering-from-scratch-zh",
