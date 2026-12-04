@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-03T17:47:01Z",
+  "generated_at": "2026-12-04T12:52:20Z",
   "stats": {
-    "total_discoveries": 305,
-    "total_stars": 5404705,
-    "total_stars_formatted": "5,404,705",
+    "total_discoveries": 306,
+    "total_stars": 5406088,
+    "total_stars_formatted": "5,406,088",
     "categories_count": {
-      "Agents": 182,
+      "Agents": 183,
       "RAG & Search": 40,
       "Observability": 2,
       "MCP & Tools": 15,
@@ -15,9 +15,9 @@
       "Vector DB": 2
     },
     "languages_count": {
+      "Python": 179,
       "TypeScript": 46,
       "Go": 17,
-      "Python": 178,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
       "C++": 7,
@@ -45,6 +45,16 @@
     "stars_formatted": "94,917"
   },
   "discoveries": [
+    {
+      "date": "2026-12-04",
+      "name": "fancyboi999/ai-engineering-from-scratch-zh",
+      "url": "https://github.com/fancyboi999/ai-engineering-from-scratch-zh",
+      "language": "Python",
+      "category": "Agents",
+      "description": "Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南",
+      "stars": 1383,
+      "stars_formatted": "1,383"
+    },
     {
       "date": "2026-12-03",
       "name": "CopilotKit/OpenBot",
