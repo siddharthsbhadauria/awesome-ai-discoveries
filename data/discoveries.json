@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T22:58:20Z",
+  "generated_at": "2026-12-05T05:55:06Z",
   "stats": {
-    "total_discoveries": 307,
-    "total_stars": 5412433,
-    "total_stars_formatted": "5,412,433",
+    "total_discoveries": 308,
+    "total_stars": 5416733,
+    "total_stars_formatted": "5,416,733",
     "categories_count": {
+      "Agents": 184,
       "RAG & Search": 41,
-      "Agents": 183,
       "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
@@ -15,8 +15,8 @@
       "Vector DB": 2
     },
     "languages_count": {
+      "Python": 180,
       "Rust": 25,
-      "Python": 179,
       "TypeScript": 46,
       "Go": 17,
       "Jupyter Notebook": 3,
@@ -45,6 +45,16 @@
     "stars_formatted": "94,917"
   },
   "discoveries": [
+    {
+      "date": "2026-12-05",
+      "name": "ucbepic/docetl",
+      "url": "https://github.com/ucbepic/docetl",
+      "language": "Python",
+      "category": "Agents",
+      "description": "A system for agentic LLM-powered data processing and ETL",
+      "stars": 4300,
+      "stars_formatted": "4,300"
+    },
     {
       "date": "2026-12-04",
       "name": "HelixDB/helix-db",
