@@ -123,3 +123,4 @@ The most popular discovery lately: **[rasbt/LLMs-from-scratch](https://github.co
 | 2026-12-04 | [fancyboi999/ai-engineering-from-scratch-zh](https://github.com/fancyboi999/ai-engineering-from-scratch-zh) | Python | Agents | Agent工程师最全学习路径 · 从零精通 AI 工程 · 20 阶段 542 课 · 中文全量翻译 + 配套站点 + 动画讲解视频 · 如何成为 AI Agent 工程师的修成指南 | ⭐ 1,383 |
 | 2026-12-04 | [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Rust | RAG & Search | HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage. | ⭐ 6,345 |
 | 2026-12-05 | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Python | Agents | A system for agentic LLM-powered data processing and ETL | ⭐ 4,300 |
+| 2026-12-05 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Python | RAG & Search | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation | ⭐ 41,036 |

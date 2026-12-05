@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T05:55:06Z",
+  "generated_at": "2026-12-05T16:47:32Z",
   "stats": {
-    "total_discoveries": 308,
-    "total_stars": 5416733,
-    "total_stars_formatted": "5,416,733",
+    "total_discoveries": 309,
+    "total_stars": 5457769,
+    "total_stars_formatted": "5,457,769",
     "categories_count": {
+      "RAG & Search": 42,
       "Agents": 184,
-      "RAG & Search": 41,
       "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
@@ -15,7 +15,7 @@
       "Vector DB": 2
     },
     "languages_count": {
-      "Python": 180,
+      "Python": 181,
       "Rust": 25,
       "TypeScript": 46,
       "Go": 17,
@@ -45,6 +45,16 @@
     "stars_formatted": "94,917"
   },
   "discoveries": [
+    {
+      "date": "2026-12-05",
+      "name": "HKUDS/LightRAG",
+      "url": "https://github.com/HKUDS/LightRAG",
+      "language": "Python",
+      "category": "RAG & Search",
+      "description": "[EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation",
+      "stars": 41036,
+      "stars_formatted": "41,036"
+    },
     {
       "date": "2026-12-05",
       "name": "ucbepic/docetl",
