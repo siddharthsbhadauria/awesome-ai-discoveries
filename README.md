@@ -11,7 +11,7 @@ Entries older than the newest 100 move to `archive/` on the 1st of each month. `
 
 <!-- FEATURED_START -->
 ### Project of the week
-The most popular discovery lately: **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)**
+The most popular discovery lately: **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)**
 <!-- FEATURED_END -->
 
 ---
@@ -125,3 +125,4 @@ The most popular discovery lately: **[infiniflow/ragflow](https://github.com/inf
 | 2026-12-05 | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Python | Agents | A system for agentic LLM-powered data processing and ETL | ⭐ 4,300 |
 | 2026-12-05 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Python | RAG & Search | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation | ⭐ 41,036 |
 | 2026-12-06 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TypeScript | Agents | The open-source app everyone uses to manage agents at work | ⭐ 119,784 |
+| 2026-12-06 | [RediSearch/RediSearch](https://github.com/RediSearch/RediSearch) | Rust | Vector DB | A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations. | ⭐ 6,246 |

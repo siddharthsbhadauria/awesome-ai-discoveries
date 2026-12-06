@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-06T05:42:32Z",
+  "generated_at": "2026-12-06T16:47:25Z",
   "stats": {
-    "total_discoveries": 310,
-    "total_stars": 5577553,
-    "total_stars_formatted": "5,577,553",
+    "total_discoveries": 311,
+    "total_stars": 5583799,
+    "total_stars_formatted": "5,583,799",
     "categories_count": {
       "Agents": 185,
+      "Vector DB": 3,
       "RAG & Search": 42,
       "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
-      "Multimodal": 11,
-      "Vector DB": 2
+      "Multimodal": 11
     },
     "languages_count": {
       "TypeScript": 47,
+      "Rust": 26,
       "Python": 181,
-      "Rust": 25,
       "Go": 17,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -54,6 +54,16 @@
       "description": "The open-source app everyone uses to manage agents at work",
       "stars": 119784,
       "stars_formatted": "119,784"
+    },
+    {
+      "date": "2026-12-06",
+      "name": "RediSearch/RediSearch",
+      "url": "https://github.com/RediSearch/RediSearch",
+      "language": "Rust",
+      "category": "Vector DB",
+      "description": "A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations.",
+      "stars": 6246,
+      "stars_formatted": "6,246"
     },
     {
       "date": "2026-12-05",
