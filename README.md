@@ -11,7 +11,7 @@ Entries older than the newest 100 move to `archive/` on the 1st of each month. `
 
 <!-- FEATURED_START -->
 ### Project of the week
-The most popular discovery lately: **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)**
+The most popular discovery lately: **[infiniflow/ragflow](https://github.com/infiniflow/ragflow)**
 <!-- FEATURED_END -->
 
 ---
@@ -124,3 +124,4 @@ The most popular discovery lately: **[rasbt/LLMs-from-scratch](https://github.co
 | 2026-12-04 | [HelixDB/helix-db](https://github.com/HelixDB/helix-db) | Rust | RAG & Search | HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage. | ⭐ 6,345 |
 | 2026-12-05 | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Python | Agents | A system for agentic LLM-powered data processing and ETL | ⭐ 4,300 |
 | 2026-12-05 | [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | Python | RAG & Search | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation | ⭐ 41,036 |
+| 2026-12-06 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TypeScript | Agents | The open-source app everyone uses to manage agents at work | ⭐ 119,784 |
