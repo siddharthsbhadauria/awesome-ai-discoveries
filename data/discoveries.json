@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T16:47:25Z",
+  "generated_at": "2026-12-07T06:03:45Z",
   "stats": {
-    "total_discoveries": 311,
-    "total_stars": 5583799,
-    "total_stars_formatted": "5,583,799",
+    "total_discoveries": 312,
+    "total_stars": 5589059,
+    "total_stars_formatted": "5,589,059",
     "categories_count": {
-      "Agents": 185,
+      "Agents": 186,
       "Vector DB": 3,
       "RAG & Search": 42,
       "Observability": 2,
@@ -15,9 +15,9 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 182,
       "TypeScript": 47,
       "Rust": 26,
-      "Python": 181,
       "Go": 17,
       "Jupyter Notebook": 3,
       "JavaScript": 8,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-07",
+      "name": "kirodotdev/KiroCrew",
+      "url": "https://github.com/kirodotdev/KiroCrew",
+      "language": "Python",
+      "category": "Agents",
+      "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
+      "stars": 5260,
+      "stars_formatted": "5,260"
+    },
     {
       "date": "2026-12-06",
       "name": "paperclipai/paperclip",
