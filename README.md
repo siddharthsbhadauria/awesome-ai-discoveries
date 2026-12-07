@@ -127,3 +127,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-06 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | TypeScript | Agents | The open-source app everyone uses to manage agents at work | ⭐ 119,784 |
 | 2026-12-06 | [RediSearch/RediSearch](https://github.com/RediSearch/RediSearch) | Rust | Vector DB | A query and indexing engine for Redis, providing secondary indexing, full-text search, vector similarity search and aggregations. | ⭐ 6,246 |
 | 2026-12-07 | [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | Python | Agents | A persistent workspace for development work that self-improves and continues beyond one session. | ⭐ 5,260 |
+| 2026-12-07 | [mindroom-ai/mindroom](https://github.com/mindroom-ai/mindroom) | Python | Agents | AI agents that know you and your work, in a chat app anyone can use. Open source, any model, self-host or hosted. | ⭐ 424 |

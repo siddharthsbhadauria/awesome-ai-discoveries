@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T06:03:45Z",
+  "generated_at": "2026-12-07T21:22:17Z",
   "stats": {
-    "total_discoveries": 312,
-    "total_stars": 5589059,
-    "total_stars_formatted": "5,589,059",
+    "total_discoveries": 313,
+    "total_stars": 5589483,
+    "total_stars_formatted": "5,589,483",
     "categories_count": {
-      "Agents": 186,
+      "Agents": 187,
       "Vector DB": 3,
       "RAG & Search": 42,
       "Observability": 2,
@@ -15,7 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 182,
+      "Python": 183,
       "TypeScript": 47,
       "Rust": 26,
       "Go": 17,
@@ -54,6 +54,16 @@
       "description": "A persistent workspace for development work that self-improves and continues beyond one session.",
       "stars": 5260,
       "stars_formatted": "5,260"
+    },
+    {
+      "date": "2026-12-07",
+      "name": "mindroom-ai/mindroom",
+      "url": "https://github.com/mindroom-ai/mindroom",
+      "language": "Python",
+      "category": "Agents",
+      "description": "AI agents that know you and your work, in a chat app anyone can use. Open source, any model, self-host or hosted.",
+      "stars": 424,
+      "stars_formatted": "424"
     },
     {
       "date": "2026-12-06",
