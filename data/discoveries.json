@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T01:38:16Z",
+  "generated_at": "2026-12-09T23:02:15Z",
   "stats": {
-    "total_discoveries": 315,
-    "total_stars": 5599310,
-    "total_stars_formatted": "5,599,310",
+    "total_discoveries": 316,
+    "total_stars": 5600263,
+    "total_stars_formatted": "5,600,263",
     "categories_count": {
       "Observability": 3,
+      "MCP & Tools": 16,
       "Vector DB": 4,
       "Agents": 187,
       "RAG & Search": 42,
-      "MCP & Tools": 15,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "Multimodal": 11
     },
     "languages_count": {
       "Python": 184,
+      "Jupyter Notebook": 4,
       "C++": 8,
       "TypeScript": 47,
       "Rust": 26,
       "Go": 17,
-      "Jupyter Notebook": 3,
       "JavaScript": 8,
       "PHP": 2,
       "Swift": 2,
@@ -54,6 +54,16 @@
       "description": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
       "stars": 1092,
       "stars_formatted": "1,092"
+    },
+    {
+      "date": "2026-12-09",
+      "name": "weaviate/recipes",
+      "url": "https://github.com/weaviate/recipes",
+      "language": "Jupyter Notebook",
+      "category": "MCP & Tools",
+      "description": "This repository shares end-to-end notebooks on how to use various Weaviate features and integrations!",
+      "stars": 953,
+      "stars_formatted": "953"
     },
     {
       "date": "2026-12-08",
