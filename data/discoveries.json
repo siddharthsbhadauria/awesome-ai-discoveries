@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-08T09:43:41Z",
+  "generated_at": "2026-12-09T01:38:16Z",
   "stats": {
-    "total_discoveries": 314,
-    "total_stars": 5598218,
-    "total_stars_formatted": "5,598,218",
+    "total_discoveries": 315,
+    "total_stars": 5599310,
+    "total_stars_formatted": "5,599,310",
     "categories_count": {
+      "Observability": 3,
       "Vector DB": 4,
       "Agents": 187,
       "RAG & Search": 42,
-      "Observability": 2,
       "MCP & Tools": 15,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 184,
       "C++": 8,
-      "Python": 183,
       "TypeScript": 47,
       "Rust": 26,
       "Go": 17,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-09",
+      "name": "mozilla-ai/otari",
+      "url": "https://github.com/mozilla-ai/otari",
+      "language": "Python",
+      "category": "Observability",
+      "description": "Open-source AI gateway you run yourself. One endpoint for 40+ providers, with virtual keys, budgets, and usage tracking.",
+      "stars": 1092,
+      "stars_formatted": "1,092"
+    },
     {
       "date": "2026-12-08",
       "name": "MariaDB/server",
