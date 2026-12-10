@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-09T23:02:15Z",
+  "generated_at": "2026-12-10T12:52:07Z",
   "stats": {
-    "total_discoveries": 316,
-    "total_stars": 5600263,
-    "total_stars_formatted": "5,600,263",
+    "total_discoveries": 317,
+    "total_stars": 5600966,
+    "total_stars_formatted": "5,600,966",
     "categories_count": {
+      "Agents": 188,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
-      "Agents": 187,
       "RAG & Search": 42,
       "AI Tool": 33,
       "LLM & Frameworks": 20,
       "Multimodal": 11
     },
     "languages_count": {
+      "Go": 18,
       "Python": 184,
       "Jupyter Notebook": 4,
       "C++": 8,
       "TypeScript": 47,
       "Rust": 26,
-      "Go": 17,
       "JavaScript": 8,
       "PHP": 2,
       "Swift": 2,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-10",
+      "name": "pardnchiu/Agenvoy",
+      "url": "https://github.com/pardnchiu/Agenvoy",
+      "language": "Go",
+      "category": "Agents",
+      "description": "A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama",
+      "stars": 703,
+      "stars_formatted": "703"
+    },
     {
       "date": "2026-12-09",
       "name": "mozilla-ai/otari",
