@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T12:52:07Z",
+  "generated_at": "2026-12-11T07:54:32Z",
   "stats": {
-    "total_discoveries": 317,
-    "total_stars": 5600966,
-    "total_stars_formatted": "5,600,966",
+    "total_discoveries": 318,
+    "total_stars": 5601276,
+    "total_stars_formatted": "5,601,276",
     "categories_count": {
-      "Agents": 188,
+      "Agents": 189,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,8 +15,8 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 185,
       "Go": 18,
-      "Python": 184,
       "Jupyter Notebook": 4,
       "C++": 8,
       "TypeScript": 47,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-11",
+      "name": "xorbitsai/xagent",
+      "url": "https://github.com/xorbitsai/xagent",
+      "language": "Python",
+      "category": "Agents",
+      "description": "Enterprise agent platform for building, deploying, and operating AI teammates.",
+      "stars": 310,
+      "stars_formatted": "310"
+    },
     {
       "date": "2026-12-10",
       "name": "pardnchiu/Agenvoy",
