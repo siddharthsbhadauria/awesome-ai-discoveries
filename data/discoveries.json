@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T01:07:46Z",
+  "generated_at": "2026-12-12T23:40:23Z",
   "stats": {
-    "total_discoveries": 319,
-    "total_stars": 5601754,
-    "total_stars_formatted": "5,601,754",
+    "total_discoveries": 320,
+    "total_stars": 5606293,
+    "total_stars_formatted": "5,606,293",
     "categories_count": {
-      "Agents": 190,
+      "Agents": 191,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,6 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Ruby": 2,
       "TypeScript": 48,
       "Python": 185,
       "Go": 18,
@@ -30,7 +31,6 @@
       "HTML": 3,
       "C": 1,
       "Clojure": 1,
-      "Ruby": 1,
       "Shell": 1
     }
   },
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-12",
+      "name": "crmne/ruby_llm",
+      "url": "https://github.com/crmne/ruby_llm",
+      "language": "Ruby",
+      "category": "Agents",
+      "description": "The Ruby AI framework.",
+      "stars": 4539,
+      "stars_formatted": "4,539"
+    },
     {
       "date": "2026-12-12",
       "name": "openwong2kim/wmux",
