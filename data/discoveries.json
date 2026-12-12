@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-11T07:54:32Z",
+  "generated_at": "2026-12-12T01:07:46Z",
   "stats": {
-    "total_discoveries": 318,
-    "total_stars": 5601276,
-    "total_stars_formatted": "5,601,276",
+    "total_discoveries": 319,
+    "total_stars": 5601754,
+    "total_stars_formatted": "5,601,754",
     "categories_count": {
-      "Agents": 189,
+      "Agents": 190,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,11 +15,11 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 48,
       "Python": 185,
       "Go": 18,
       "Jupyter Notebook": 4,
       "C++": 8,
-      "TypeScript": 47,
       "Rust": 26,
       "JavaScript": 8,
       "PHP": 2,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-12",
+      "name": "openwong2kim/wmux",
+      "url": "https://github.com/openwong2kim/wmux",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "The ADE for AI agents. Automate everything else. Do your true work.",
+      "stars": 478,
+      "stars_formatted": "478"
+    },
     {
       "date": "2026-12-11",
       "name": "xorbitsai/xagent",

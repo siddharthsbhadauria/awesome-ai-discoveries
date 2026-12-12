@@ -133,3 +133,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-09 | [weaviate/recipes](https://github.com/weaviate/recipes) | Jupyter Notebook | MCP & Tools | This repository shares end-to-end notebooks on how to use various Weaviate features and integrations! | ⭐ 953 |
 | 2026-12-10 | [pardnchiu/Agenvoy](https://github.com/pardnchiu/Agenvoy) | Go | Agents | A local AI agent harness in Go that runs 24/7 with auto-built tools, MCP, and Ollama | ⭐ 703 |
 | 2026-12-11 | [xorbitsai/xagent](https://github.com/xorbitsai/xagent) | Python | Agents | Enterprise agent platform for building, deploying, and operating AI teammates. | ⭐ 310 |
+| 2026-12-12 | [openwong2kim/wmux](https://github.com/openwong2kim/wmux) | TypeScript | Agents | The ADE for AI agents. Automate everything else. Do your true work. | ⭐ 478 |
