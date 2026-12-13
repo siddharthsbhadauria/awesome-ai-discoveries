@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T23:40:23Z",
+  "generated_at": "2026-12-13T11:33:50Z",
   "stats": {
-    "total_discoveries": 320,
-    "total_stars": 5606293,
-    "total_stars_formatted": "5,606,293",
+    "total_discoveries": 321,
+    "total_stars": 5606601,
+    "total_stars_formatted": "5,606,601",
     "categories_count": {
-      "Agents": 191,
+      "Agents": 192,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,8 +15,8 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 49,
       "Ruby": 2,
-      "TypeScript": 48,
       "Python": 185,
       "Go": 18,
       "Jupyter Notebook": 4,
@@ -45,6 +45,16 @@
     "stars_formatted": "119,784"
   },
   "discoveries": [
+    {
+      "date": "2026-12-13",
+      "name": "yangheng95/opencorvus",
+      "url": "https://github.com/yangheng95/opencorvus",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Open-source multi-agent harness for multi-hour engineering, research, and verified delivery. MIT & self-hosted.",
+      "stars": 308,
+      "stars_formatted": "308"
+    },
     {
       "date": "2026-12-12",
       "name": "crmne/ruby_llm",
