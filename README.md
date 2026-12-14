@@ -136,3 +136,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-12 | [openwong2kim/wmux](https://github.com/openwong2kim/wmux) | TypeScript | Agents | The ADE for AI agents. Automate everything else. Do your true work. | ⭐ 478 |
 | 2026-12-12 | [crmne/ruby_llm](https://github.com/crmne/ruby_llm) | Ruby | Agents | The Ruby AI framework. | ⭐ 4,539 |
 | 2026-12-13 | [yangheng95/opencorvus](https://github.com/yangheng95/opencorvus) | TypeScript | Agents | Open-source multi-agent harness for multi-hour engineering, research, and verified delivery. MIT & self-hosted. | ⭐ 308 |
+| 2026-12-14 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | TypeScript | Agents | Open source agentic operating system | ⭐ 19,980 |

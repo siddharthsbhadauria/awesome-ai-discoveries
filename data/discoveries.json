@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T11:33:50Z",
+  "generated_at": "2026-12-14T06:01:59Z",
   "stats": {
-    "total_discoveries": 321,
-    "total_stars": 5606601,
-    "total_stars_formatted": "5,606,601",
+    "total_discoveries": 322,
+    "total_stars": 5626581,
+    "total_stars_formatted": "5,626,581",
     "categories_count": {
-      "Agents": 192,
+      "Agents": 193,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,7 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
-      "TypeScript": 49,
+      "TypeScript": 50,
       "Ruby": 2,
       "Python": 185,
       "Go": 18,
@@ -35,16 +35,26 @@
     }
   },
   "featured": {
-    "date": "2026-12-06",
-    "name": "paperclipai/paperclip",
-    "url": "https://github.com/paperclipai/paperclip",
+    "date": "2026-12-14",
+    "name": "elizaOS/eliza",
+    "url": "https://github.com/elizaOS/eliza",
     "language": "TypeScript",
     "category": "Agents",
-    "description": "The open-source app everyone uses to manage agents at work",
-    "stars": 119784,
-    "stars_formatted": "119,784"
+    "description": "Open source agentic operating system",
+    "stars": 19980,
+    "stars_formatted": "19,980"
   },
   "discoveries": [
+    {
+      "date": "2026-12-14",
+      "name": "elizaOS/eliza",
+      "url": "https://github.com/elizaOS/eliza",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Open source agentic operating system",
+      "stars": 19980,
+      "stars_formatted": "19,980"
+    },
     {
       "date": "2026-12-13",
       "name": "yangheng95/opencorvus",
