@@ -137,3 +137,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-12 | [crmne/ruby_llm](https://github.com/crmne/ruby_llm) | Ruby | Agents | The Ruby AI framework. | ⭐ 4,539 |
 | 2026-12-13 | [yangheng95/opencorvus](https://github.com/yangheng95/opencorvus) | TypeScript | Agents | Open-source multi-agent harness for multi-hour engineering, research, and verified delivery. MIT & self-hosted. | ⭐ 308 |
 | 2026-12-14 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | TypeScript | Agents | Open source agentic operating system | ⭐ 19,980 |
+| 2026-12-15 | [dimensionalOS/dimos](https://github.com/dimensionalOS/dimos) | Python | Agents | Dimensional is the agentic operating system for physical space. Command humanoids, quadrupeds, drones, and other hardware platforms in natural language and build multi-agent systems that work seamlessly with physical input (cameras, lidar, actuators). | ⭐ 4,852 |
