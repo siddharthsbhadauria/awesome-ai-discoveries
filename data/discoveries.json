@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T03:26:07Z",
+  "generated_at": "2026-12-16T18:37:53Z",
   "stats": {
-    "total_discoveries": 324,
-    "total_stars": 5635071,
-    "total_stars_formatted": "5,635,071",
+    "total_discoveries": 325,
+    "total_stars": 5637278,
+    "total_stars_formatted": "5,637,278",
     "categories_count": {
       "LLM & Frameworks": 21,
-      "Agents": 194,
+      "Agents": 195,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -16,6 +16,7 @@
     },
     "languages_count": {
       "Python": 187,
+      "PHP": 3,
       "TypeScript": 50,
       "Ruby": 2,
       "Go": 18,
@@ -23,7 +24,6 @@
       "C++": 8,
       "Rust": 26,
       "JavaScript": 8,
-      "PHP": 2,
       "Swift": 2,
       "Lean": 2,
       "Kotlin": 1,
@@ -54,6 +54,16 @@
       "description": "A library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit and 4-bit floating point (FP8 and FP4) precision on Hopper, Ada and Blackwell GPUs, to provide better performance with lower memory utilization in both training and inference.",
       "stars": 3638,
       "stars_formatted": "3,638"
+    },
+    {
+      "date": "2026-12-16",
+      "name": "neuron-core/neuron-ai",
+      "url": "https://github.com/neuron-core/neuron-ai",
+      "language": "PHP",
+      "category": "Agents",
+      "description": "The Agentic Framework of the PHP ecosystem to build production-ready AI driven applications. Connect components (LLMs, Tools, vector DBs, memory) to agents that interact with your data and UI.",
+      "stars": 2207,
+      "stars_formatted": "2,207"
     },
     {
       "date": "2026-12-15",
