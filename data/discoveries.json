@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-15T04:26:47Z",
+  "generated_at": "2026-12-16T03:26:07Z",
   "stats": {
-    "total_discoveries": 323,
-    "total_stars": 5631433,
-    "total_stars_formatted": "5,631,433",
+    "total_discoveries": 324,
+    "total_stars": 5635071,
+    "total_stars_formatted": "5,635,071",
     "categories_count": {
+      "LLM & Frameworks": 21,
       "Agents": 194,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
       "RAG & Search": 42,
       "AI Tool": 33,
-      "LLM & Frameworks": 20,
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 186,
+      "Python": 187,
       "TypeScript": 50,
       "Ruby": 2,
       "Go": 18,
@@ -45,6 +45,16 @@
     "stars_formatted": "19,980"
   },
   "discoveries": [
+    {
+      "date": "2026-12-16",
+      "name": "NVIDIA/TransformerEngine",
+      "url": "https://github.com/NVIDIA/TransformerEngine",
+      "language": "Python",
+      "category": "LLM & Frameworks",
+      "description": "A library for accelerating Transformer models on NVIDIA GPUs, including using 8-bit and 4-bit floating point (FP8 and FP4) precision on Hopper, Ada and Blackwell GPUs, to provide better performance with lower memory utilization in both training and inference.",
+      "stars": 3638,
+      "stars_formatted": "3,638"
+    },
     {
       "date": "2026-12-15",
       "name": "dimensionalOS/dimos",
