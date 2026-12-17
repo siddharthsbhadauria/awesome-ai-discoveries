@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-17T04:35:10Z",
+  "generated_at": "2026-12-17T14:51:06Z",
   "stats": {
-    "total_discoveries": 326,
-    "total_stars": 5639248,
-    "total_stars_formatted": "5,639,248",
+    "total_discoveries": 327,
+    "total_stars": 5642489,
+    "total_stars_formatted": "5,642,489",
     "categories_count": {
+      "AI Tool": 34,
       "Agents": 196,
       "LLM & Frameworks": 21,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
       "RAG & Search": 42,
-      "AI Tool": 33,
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 188,
       "Go": 19,
-      "Python": 187,
       "PHP": 3,
       "TypeScript": 50,
       "Ruby": 2,
@@ -45,6 +45,16 @@
     "stars_formatted": "19,980"
   },
   "discoveries": [
+    {
+      "date": "2026-12-17",
+      "name": "Jittor/jittor",
+      "url": "https://github.com/Jittor/jittor",
+      "language": "Python",
+      "category": "AI Tool",
+      "description": "Jittor is a high-performance deep learning framework based on JIT compiling and meta-operators.",
+      "stars": 3241,
+      "stars_formatted": "3,241"
+    },
     {
       "date": "2026-12-17",
       "name": "trpc-group/trpc-agent-go",
