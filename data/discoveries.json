@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T18:37:53Z",
+  "generated_at": "2026-12-17T04:35:10Z",
   "stats": {
-    "total_discoveries": 325,
-    "total_stars": 5637278,
-    "total_stars_formatted": "5,637,278",
+    "total_discoveries": 326,
+    "total_stars": 5639248,
+    "total_stars_formatted": "5,639,248",
     "categories_count": {
+      "Agents": 196,
       "LLM & Frameworks": 21,
-      "Agents": 195,
       "Observability": 3,
       "MCP & Tools": 16,
       "Vector DB": 4,
@@ -15,11 +15,11 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Go": 19,
       "Python": 187,
       "PHP": 3,
       "TypeScript": 50,
       "Ruby": 2,
-      "Go": 18,
       "Jupyter Notebook": 4,
       "C++": 8,
       "Rust": 26,
@@ -45,6 +45,16 @@
     "stars_formatted": "19,980"
   },
   "discoveries": [
+    {
+      "date": "2026-12-17",
+      "name": "trpc-group/trpc-agent-go",
+      "url": "https://github.com/trpc-group/trpc-agent-go",
+      "language": "Go",
+      "category": "Agents",
+      "description": "A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability.",
+      "stars": 1970,
+      "stars_formatted": "1,970"
+    },
     {
       "date": "2026-12-16",
       "name": "NVIDIA/TransformerEngine",
