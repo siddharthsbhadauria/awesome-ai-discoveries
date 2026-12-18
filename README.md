@@ -143,3 +143,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-17 | [trpc-group/trpc-agent-go](https://github.com/trpc-group/trpc-agent-go) | Go | Agents | A Go framework for building production agent systems with graph workflows, tools, memory, A2A, AG-UI, MCP, evaluation, and observability. | ⭐ 1,970 |
 | 2026-12-17 | [Jittor/jittor](https://github.com/Jittor/jittor) | Python | AI Tool | Jittor is a high-performance deep learning framework based on JIT compiling and meta-operators. | ⭐ 3,241 |
 | 2026-12-17 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | Python | Agents | LlamaIndex is the document processing platform for AI | ⭐ 53,285 |
+| 2026-12-18 | [pollinations/pollinations](https://github.com/pollinations/pollinations) | TypeScript | Agents | Your Friendly Open-Source Gen-AI Platform | ⭐ 5,383 |

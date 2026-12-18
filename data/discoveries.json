@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:15:38Z",
+  "generated_at": "2026-12-18T03:51:37Z",
   "stats": {
-    "total_discoveries": 328,
-    "total_stars": 5695774,
-    "total_stars_formatted": "5,695,774",
+    "total_discoveries": 329,
+    "total_stars": 5701157,
+    "total_stars_formatted": "5,701,157",
     "categories_count": {
-      "Agents": 197,
+      "Agents": 198,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
@@ -15,10 +15,10 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 51,
       "Python": 189,
       "Go": 19,
       "PHP": 3,
-      "TypeScript": 50,
       "Ruby": 2,
       "Jupyter Notebook": 4,
       "C++": 8,
@@ -45,6 +45,16 @@
     "stars_formatted": "53,285"
   },
   "discoveries": [
+    {
+      "date": "2026-12-18",
+      "name": "pollinations/pollinations",
+      "url": "https://github.com/pollinations/pollinations",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Your Friendly Open-Source Gen-AI Platform",
+      "stars": 5383,
+      "stars_formatted": "5,383"
+    },
     {
       "date": "2026-12-17",
       "name": "run-llama/llama_index",
