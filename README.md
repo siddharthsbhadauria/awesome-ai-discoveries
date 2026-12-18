@@ -145,3 +145,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-17 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | Python | Agents | LlamaIndex is the document processing platform for AI | ⭐ 53,285 |
 | 2026-12-18 | [pollinations/pollinations](https://github.com/pollinations/pollinations) | TypeScript | Agents | Your Friendly Open-Source Gen-AI Platform | ⭐ 5,383 |
 | 2026-12-18 | [simonlin1212/TradingAgents-astock](https://github.com/simonlin1212/TradingAgents-astock) | Python | Agents | A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。 | ⭐ 4,237 |
+| 2026-12-18 | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | Python | MCP & Tools | Official, Anthropic-managed directory of high quality Claude Code Plugins. | ⭐ 50,168 |

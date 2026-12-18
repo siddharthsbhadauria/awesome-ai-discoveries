@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-18T14:39:04Z",
+  "generated_at": "2026-12-18T20:17:27Z",
   "stats": {
-    "total_discoveries": 330,
-    "total_stars": 5705394,
-    "total_stars_formatted": "5,705,394",
+    "total_discoveries": 331,
+    "total_stars": 5755562,
+    "total_stars_formatted": "5,755,562",
     "categories_count": {
+      "MCP & Tools": 17,
       "Agents": 199,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
-      "MCP & Tools": 16,
       "Vector DB": 4,
       "RAG & Search": 42,
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 191,
       "TypeScript": 51,
-      "Python": 190,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
@@ -45,6 +45,16 @@
     "stars_formatted": "53,285"
   },
   "discoveries": [
+    {
+      "date": "2026-12-18",
+      "name": "anthropics/claude-plugins-official",
+      "url": "https://github.com/anthropics/claude-plugins-official",
+      "language": "Python",
+      "category": "MCP & Tools",
+      "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
+      "stars": 50168,
+      "stars_formatted": "50,168"
+    },
     {
       "date": "2026-12-18",
       "name": "pollinations/pollinations",
