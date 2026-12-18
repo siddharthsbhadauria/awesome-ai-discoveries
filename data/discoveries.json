@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T03:51:37Z",
+  "generated_at": "2026-12-18T14:39:04Z",
   "stats": {
-    "total_discoveries": 329,
-    "total_stars": 5701157,
-    "total_stars_formatted": "5,701,157",
+    "total_discoveries": 330,
+    "total_stars": 5705394,
+    "total_stars_formatted": "5,705,394",
     "categories_count": {
-      "Agents": 198,
+      "Agents": 199,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
@@ -16,7 +16,7 @@
     },
     "languages_count": {
       "TypeScript": 51,
-      "Python": 189,
+      "Python": 190,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
@@ -54,6 +54,16 @@
       "description": "Your Friendly Open-Source Gen-AI Platform",
       "stars": 5383,
       "stars_formatted": "5,383"
+    },
+    {
+      "date": "2026-12-18",
+      "name": "simonlin1212/TradingAgents-astock",
+      "url": "https://github.com/simonlin1212/TradingAgents-astock",
+      "language": "Python",
+      "category": "Agents",
+      "description": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/bear debate, risk assessment。",
+      "stars": 4237,
+      "stars_formatted": "4,237"
     },
     {
       "date": "2026-12-17",
