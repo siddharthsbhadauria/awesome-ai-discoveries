@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T13:49:34Z",
+  "generated_at": "2026-12-19T19:29:42Z",
   "stats": {
-    "total_discoveries": 333,
-    "total_stars": 5838566,
-    "total_stars_formatted": "5,838,566",
+    "total_discoveries": 334,
+    "total_stars": 5840088,
+    "total_stars_formatted": "5,840,088",
     "categories_count": {
-      "Agents": 201,
+      "Agents": 202,
       "MCP & Tools": 17,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
@@ -16,7 +16,7 @@
     },
     "languages_count": {
       "Python": 192,
-      "TypeScript": 52,
+      "TypeScript": 53,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
@@ -54,6 +54,16 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "stars": 82289,
       "stars_formatted": "82,289"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "KettuAI/Kettu",
+      "url": "https://github.com/KettuAI/Kettu",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+      "stars": 1522,
+      "stars_formatted": "1,522"
     },
     {
       "date": "2026-12-19",
