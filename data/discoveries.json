@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T03:47:30Z",
+  "generated_at": "2026-12-19T13:49:34Z",
   "stats": {
-    "total_discoveries": 332,
-    "total_stars": 5837851,
-    "total_stars_formatted": "5,837,851",
+    "total_discoveries": 333,
+    "total_stars": 5838566,
+    "total_stars_formatted": "5,838,566",
     "categories_count": {
-      "Agents": 200,
+      "Agents": 201,
       "MCP & Tools": 17,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
@@ -16,7 +16,7 @@
     },
     "languages_count": {
       "Python": 192,
-      "TypeScript": 51,
+      "TypeScript": 52,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
@@ -54,6 +54,16 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "stars": 82289,
       "stars_formatted": "82,289"
+    },
+    {
+      "date": "2026-12-19",
+      "name": "acryldev/acryl",
+      "url": "https://github.com/acryldev/acryl",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in.",
+      "stars": 715,
+      "stars_formatted": "715"
     },
     {
       "date": "2026-12-18",
