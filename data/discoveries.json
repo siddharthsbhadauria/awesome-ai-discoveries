@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20T14:02:37Z",
+  "generated_at": "2026-12-20T19:45:56Z",
   "stats": {
-    "total_discoveries": 336,
-    "total_stars": 5845440,
-    "total_stars_formatted": "5,845,440",
+    "total_discoveries": 337,
+    "total_stars": 5846688,
+    "total_stars_formatted": "5,846,688",
     "categories_count": {
       "Agents": 203,
       "MCP & Tools": 18,
+      "RAG & Search": 43,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
       "Vector DB": 4,
-      "RAG & Search": 42,
       "Multimodal": 11
     },
     "languages_count": {
       "Markdown": 1,
       "Python": 193,
+      "Rust": 27,
       "TypeScript": 53,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
       "Jupyter Notebook": 4,
       "C++": 8,
-      "Rust": 26,
       "JavaScript": 8,
       "Swift": 2,
       "Lean": 2,
@@ -65,6 +65,16 @@
       "description": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestration, 15+ LLM providers, MCP Hub, memory, avatars & group chat, skills, sandbox, and IM gateway (Feishu/WeChat).",
       "stars": 1396,
       "stars_formatted": "1,396"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "yfedoseev/pdf_oxide",
+      "url": "https://github.com/yfedoseev/pdf_oxide",
+      "language": "Rust",
+      "category": "RAG & Search",
+      "description": "The fastest PDF library for Python and Rust. Text extraction, image extraction, markdown conversion, PDF creation & editing. 0.8ms mean, 5× faster than industry leaders, 100% pass rate on 3,830 PDFs. MIT/Apache-2.0.",
+      "stars": 1248,
+      "stars_formatted": "1,248"
     },
     {
       "date": "2026-12-19",
