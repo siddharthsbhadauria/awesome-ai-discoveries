@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T19:29:42Z",
+  "generated_at": "2026-12-20T03:34:30Z",
   "stats": {
-    "total_discoveries": 334,
-    "total_stars": 5840088,
-    "total_stars_formatted": "5,840,088",
+    "total_discoveries": 335,
+    "total_stars": 5844044,
+    "total_stars_formatted": "5,844,044",
     "categories_count": {
-      "Agents": 202,
+      "Agents": 203,
       "MCP & Tools": 17,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
@@ -15,6 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Markdown": 1,
       "Python": 192,
       "TypeScript": 53,
       "Go": 19,
@@ -45,6 +46,16 @@
     "stars_formatted": "82,289"
   },
   "discoveries": [
+    {
+      "date": "2026-12-20",
+      "name": "amitshekhariitbhu/ai-engineering-interview-questions",
+      "url": "https://github.com/amitshekhariitbhu/ai-engineering-interview-questions",
+      "language": "Markdown",
+      "category": "Agents",
+      "description": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
+      "stars": 3956,
+      "stars_formatted": "3,956"
+    },
     {
       "date": "2026-12-19",
       "name": "headroomlabs-ai/headroom",

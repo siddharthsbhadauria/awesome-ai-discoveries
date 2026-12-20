@@ -11,7 +11,7 @@ Entries older than the newest 100 move to `archive/` on the 1st of each month. `
 
 <!-- FEATURED_START -->
 ### Project of the week
-The most popular discovery lately: **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)**
+The most popular discovery lately: **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)**
 <!-- FEATURED_END -->
 
 ---
@@ -149,3 +149,4 @@ The most popular discovery lately: **[paperclipai/paperclip](https://github.com/
 | 2026-12-19 | [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) | Python | Agents | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server. | ⭐ 82,289 |
 | 2026-12-19 | [acryldev/acryl](https://github.com/acryldev/acryl) | TypeScript | Agents | ACRYL (Agent Context Relay Yielding Lifecycles) is a platform for agentic apps: build them with any coding agent inside, run them as desktop, web, cli-tui or deploy to cloud, share them as Blends. Every feature is a swappable plugin. Each app is a Blend of swappable plugins with coding agents built in. | ⭐ 715 |
 | 2026-12-19 | [KettuAI/Kettu](https://github.com/KettuAI/Kettu) | TypeScript | Agents | Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window. | ⭐ 1,522 |
+| 2026-12-20 | [amitshekhariitbhu/ai-engineering-interview-questions](https://github.com/amitshekhariitbhu/ai-engineering-interview-questions) | Markdown | Agents | Your Cheat Sheet for AI Engineering Interview – Questions and Answers. | ⭐ 3,956 |
