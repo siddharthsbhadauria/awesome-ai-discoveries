@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T03:34:30Z",
+  "generated_at": "2026-12-20T14:02:37Z",
   "stats": {
-    "total_discoveries": 335,
-    "total_stars": 5844044,
-    "total_stars_formatted": "5,844,044",
+    "total_discoveries": 336,
+    "total_stars": 5845440,
+    "total_stars_formatted": "5,845,440",
     "categories_count": {
       "Agents": 203,
-      "MCP & Tools": 17,
+      "MCP & Tools": 18,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
@@ -16,7 +16,7 @@
     },
     "languages_count": {
       "Markdown": 1,
-      "Python": 192,
+      "Python": 193,
       "TypeScript": 53,
       "Go": 19,
       "PHP": 3,
@@ -55,6 +55,16 @@
       "description": "Your Cheat Sheet for AI Engineering Interview – Questions and Answers.",
       "stars": 3956,
       "stars_formatted": "3,956"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "DemonDamon/AgenticX",
+      "url": "https://github.com/DemonDamon/AgenticX",
+      "language": "Python",
+      "category": "MCP & Tools",
+      "description": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestration, 15+ LLM providers, MCP Hub, memory, avatars & group chat, skills, sandbox, and IM gateway (Feishu/WeChat).",
+      "stars": 1396,
+      "stars_formatted": "1,396"
     },
     {
       "date": "2026-12-19",
