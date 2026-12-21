@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T03:52:38Z",
+  "generated_at": "2026-12-21T17:32:46Z",
   "stats": {
-    "total_discoveries": 338,
-    "total_stars": 5850726,
-    "total_stars_formatted": "5,850,726",
+    "total_discoveries": 339,
+    "total_stars": 5851838,
+    "total_stars_formatted": "5,851,838",
     "categories_count": {
       "MCP & Tools": 19,
-      "Agents": 203,
+      "Agents": 204,
       "RAG & Search": 43,
       "AI Tool": 34,
       "LLM & Frameworks": 21,
@@ -16,6 +16,7 @@
     },
     "languages_count": {
       "Python": 194,
+      "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
       "TypeScript": 53,
@@ -24,7 +25,6 @@
       "Ruby": 2,
       "Jupyter Notebook": 4,
       "C++": 8,
-      "JavaScript": 8,
       "Swift": 2,
       "Lean": 2,
       "Kotlin": 1,
@@ -55,6 +55,16 @@
       "description": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for printed circuit board design.",
       "stars": 4038,
       "stars_formatted": "4,038"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "HiveForensics-AI/knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "category": "Agents",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 1112,
+      "stars_formatted": "1,112"
     },
     {
       "date": "2026-12-20",
