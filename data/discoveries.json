@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-21T17:32:46Z",
+  "generated_at": "2026-12-22T05:27:32Z",
   "stats": {
-    "total_discoveries": 339,
-    "total_stars": 5851838,
-    "total_stars_formatted": "5,851,838",
+    "total_discoveries": 340,
+    "total_stars": 5854208,
+    "total_stars_formatted": "5,854,208",
     "categories_count": {
+      "AI Tool": 35,
       "MCP & Tools": 19,
       "Agents": 204,
       "RAG & Search": 43,
-      "AI Tool": 34,
       "LLM & Frameworks": 21,
       "Observability": 3,
       "Vector DB": 4,
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 194,
+      "Python": 195,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -46,6 +46,16 @@
     "stars_formatted": "82,289"
   },
   "discoveries": [
+    {
+      "date": "2026-12-22",
+      "name": "haziqahmedqasmi/PeakCut",
+      "url": "https://github.com/haziqahmedqasmi/PeakCut",
+      "language": "Python",
+      "category": "AI Tool",
+      "description": "AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live.",
+      "stars": 2370,
+      "stars_formatted": "2,370"
+    },
     {
       "date": "2026-12-21",
       "name": "mixelpixx/KiCAD-MCP-Server",
