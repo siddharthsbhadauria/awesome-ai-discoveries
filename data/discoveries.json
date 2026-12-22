@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T05:27:32Z",
+  "generated_at": "2026-12-22T15:31:52Z",
   "stats": {
-    "total_discoveries": 340,
-    "total_stars": 5854208,
-    "total_stars_formatted": "5,854,208",
+    "total_discoveries": 341,
+    "total_stars": 5858860,
+    "total_stars_formatted": "5,858,860",
     "categories_count": {
+      "Agents": 205,
       "AI Tool": 35,
       "MCP & Tools": 19,
-      "Agents": 204,
       "RAG & Search": 43,
       "LLM & Frameworks": 21,
       "Observability": 3,
@@ -15,11 +15,11 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 54,
       "Python": 195,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
-      "TypeScript": 53,
       "Go": 19,
       "PHP": 3,
       "Ruby": 2,
@@ -46,6 +46,16 @@
     "stars_formatted": "82,289"
   },
   "discoveries": [
+    {
+      "date": "2026-12-22",
+      "name": "CaviraOSS/LongMemory",
+      "url": "https://github.com/CaviraOSS/LongMemory",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+      "stars": 4652,
+      "stars_formatted": "4,652"
+    },
     {
       "date": "2026-12-22",
       "name": "haziqahmedqasmi/PeakCut",
