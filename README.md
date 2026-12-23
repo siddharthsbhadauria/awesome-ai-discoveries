@@ -157,3 +157,4 @@ The most popular discovery lately: **[headroomlabs-ai/headroom](https://github.c
 | 2026-12-22 | [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | Python | AI Tool | AI clipping for long videos and live streams: captioned 9:16 clips for Shorts, Reels and TikTok. Self-hosted with your own AI key, or the full version at peakcut.live. | ⭐ 2,370 |
 | 2026-12-22 | [CaviraOSS/LongMemory](https://github.com/CaviraOSS/LongMemory) | TypeScript | Agents | Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc. | ⭐ 4,652 |
 | 2026-12-22 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Python | Agents | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | ⭐ 148,914 |
+| 2026-12-23 | [alookai/alook](https://github.com/alookai/alook) | TypeScript | Agents | Multi-Agent Collaboration for Team and Friends | ⭐ 1,690 |

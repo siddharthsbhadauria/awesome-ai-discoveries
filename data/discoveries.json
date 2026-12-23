@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T21:14:14Z",
+  "generated_at": "2026-12-23T04:42:36Z",
   "stats": {
-    "total_discoveries": 342,
-    "total_stars": 6007774,
-    "total_stars_formatted": "6,007,774",
+    "total_discoveries": 343,
+    "total_stars": 6009464,
+    "total_stars_formatted": "6,009,464",
     "categories_count": {
-      "Agents": 206,
+      "Agents": 207,
       "AI Tool": 35,
       "MCP & Tools": 19,
       "RAG & Search": 43,
@@ -15,8 +15,8 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 55,
       "Python": 196,
-      "TypeScript": 54,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-23",
+      "name": "alookai/alook",
+      "url": "https://github.com/alookai/alook",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Multi-Agent Collaboration for Team and Friends",
+      "stars": 1690,
+      "stars_formatted": "1,690"
+    },
     {
       "date": "2026-12-22",
       "name": "Shubhamsaboo/awesome-llm-apps",
