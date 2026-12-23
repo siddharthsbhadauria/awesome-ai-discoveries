@@ -159,3 +159,4 @@ The most popular discovery lately: **[headroomlabs-ai/headroom](https://github.c
 | 2026-12-22 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | Python | Agents | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. | ⭐ 148,914 |
 | 2026-12-23 | [alookai/alook](https://github.com/alookai/alook) | TypeScript | Agents | Multi-Agent Collaboration for Team and Friends | ⭐ 1,690 |
 | 2026-12-23 | [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | Python | Agents | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it. | ⭐ 89,346 |
+| 2026-12-23 | [yilewang/llm-for-zotero](https://github.com/yilewang/llm-for-zotero) | TypeScript | MCP & Tools | An open-source research agent system for your Zotero library. | ⭐ 3,804 |
