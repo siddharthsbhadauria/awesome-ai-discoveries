@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T21:02:27Z",
+  "generated_at": "2026-12-24T04:48:43Z",
   "stats": {
-    "total_discoveries": 345,
-    "total_stars": 6102614,
-    "total_stars_formatted": "6,102,614",
+    "total_discoveries": 346,
+    "total_stars": 6104158,
+    "total_stars_formatted": "6,104,158",
     "categories_count": {
-      "Agents": 208,
+      "Agents": 209,
       "MCP & Tools": 20,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,8 +15,8 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "TypeScript": 57,
       "Python": 197,
-      "TypeScript": 56,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-24",
+      "name": "first-fluke/oh-my-agent",
+      "url": "https://github.com/first-fluke/oh-my-agent",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
+      "stars": 1544,
+      "stars_formatted": "1,544"
+    },
     {
       "date": "2026-12-23",
       "name": "unclecode/crawl4ai",
