@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-24T04:48:43Z",
+  "generated_at": "2026-12-24T15:23:31Z",
   "stats": {
-    "total_discoveries": 346,
-    "total_stars": 6104158,
-    "total_stars_formatted": "6,104,158",
+    "total_discoveries": 347,
+    "total_stars": 6108643,
+    "total_stars_formatted": "6,108,643",
     "categories_count": {
+      "LLM & Frameworks": 22,
       "Agents": 209,
       "MCP & Tools": 20,
       "AI Tool": 35,
       "RAG & Search": 43,
-      "LLM & Frameworks": 21,
       "Observability": 3,
       "Vector DB": 4,
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 198,
       "TypeScript": 57,
-      "Python": 197,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-24",
+      "name": "SwanHubX/SwanLab",
+      "url": "https://github.com/SwanHubX/SwanLab",
+      "language": "Python",
+      "category": "LLM & Frameworks",
+      "description": "⚡️SwanLab - an open-source, modern-design AI training tracking and visualization tool. Supports Cloud / Self-hosted use. Integrated with PyTorch / Transformers / verl / LLaMA Factory / ms-swift / Ultralytics / MMEngine / Keras etc.",
+      "stars": 4485,
+      "stars_formatted": "4,485"
+    },
     {
       "date": "2026-12-24",
       "name": "first-fluke/oh-my-agent",
