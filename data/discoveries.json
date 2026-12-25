@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T04:33:37Z",
+  "generated_at": "2026-12-25T15:27:23Z",
   "stats": {
-    "total_discoveries": 349,
-    "total_stars": 6188720,
-    "total_stars_formatted": "6,188,720",
+    "total_discoveries": 350,
+    "total_stars": 6209692,
+    "total_stars_formatted": "6,209,692",
     "categories_count": {
-      "Agents": 211,
+      "Agents": 212,
       "LLM & Frameworks": 22,
       "MCP & Tools": 20,
       "AI Tool": 35,
@@ -16,8 +16,8 @@
     },
     "languages_count": {
       "HTML": 4,
+      "TypeScript": 58,
       "Python": 199,
-      "TypeScript": 57,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -55,6 +55,16 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "stars": 75725,
       "stars_formatted": "75,725"
+    },
+    {
+      "date": "2026-12-25",
+      "name": "kortix-ai/CompanyOS",
+      "url": "https://github.com/kortix-ai/CompanyOS",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
+      "stars": 20972,
+      "stars_formatted": "20,972"
     },
     {
       "date": "2026-12-24",
