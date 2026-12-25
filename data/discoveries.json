@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T20:59:56Z",
+  "generated_at": "2026-12-25T04:33:37Z",
   "stats": {
-    "total_discoveries": 348,
-    "total_stars": 6112995,
-    "total_stars_formatted": "6,112,995",
+    "total_discoveries": 349,
+    "total_stars": 6188720,
+    "total_stars_formatted": "6,188,720",
     "categories_count": {
+      "Agents": 211,
       "LLM & Frameworks": 22,
-      "Agents": 210,
       "MCP & Tools": 20,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,6 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "HTML": 4,
       "Python": 199,
       "TypeScript": 57,
       "JavaScript": 9,
@@ -29,7 +30,6 @@
       "Lean": 2,
       "Kotlin": 1,
       "Java": 8,
-      "HTML": 3,
       "C": 1,
       "Clojure": 1,
       "Shell": 1
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-25",
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "language": "HTML",
+      "category": "Agents",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 75725,
+      "stars_formatted": "75,725"
+    },
     {
       "date": "2026-12-24",
       "name": "SwanHubX/SwanLab",
