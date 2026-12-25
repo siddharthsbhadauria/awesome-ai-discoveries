@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T15:27:23Z",
+  "generated_at": "2026-12-25T21:05:10Z",
   "stats": {
-    "total_discoveries": 350,
-    "total_stars": 6209692,
-    "total_stars_formatted": "6,209,692",
+    "total_discoveries": 351,
+    "total_stars": 6334041,
+    "total_stars_formatted": "6,334,041",
     "categories_count": {
-      "Agents": 212,
+      "Agents": 213,
       "LLM & Frameworks": 22,
       "MCP & Tools": 20,
       "AI Tool": 35,
@@ -15,9 +15,9 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 200,
       "HTML": 4,
       "TypeScript": 58,
-      "Python": 199,
       "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-25",
+      "name": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "language": "Python",
+      "category": "Agents",
+      "description": "Stealth browser infrastructure for AI agents.",
+      "stars": 124349,
+      "stars_formatted": "124,349"
+    },
     {
       "date": "2026-12-25",
       "name": "shanraisshan/claude-code-best-practice",
