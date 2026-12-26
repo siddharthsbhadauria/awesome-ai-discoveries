@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T21:05:10Z",
+  "generated_at": "2026-12-26T04:30:24Z",
   "stats": {
-    "total_discoveries": 351,
-    "total_stars": 6334041,
-    "total_stars_formatted": "6,334,041",
+    "total_discoveries": 352,
+    "total_stars": 6335429,
+    "total_stars_formatted": "6,335,429",
     "categories_count": {
+      "MCP & Tools": 21,
       "Agents": 213,
       "LLM & Frameworks": 22,
-      "MCP & Tools": 20,
       "AI Tool": 35,
       "RAG & Search": 43,
       "Observability": 3,
@@ -15,7 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 200,
+      "Python": 201,
       "HTML": 4,
       "TypeScript": 58,
       "JavaScript": 9,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-26",
+      "name": "study8677/repobrain",
+      "url": "https://github.com/study8677/repobrain",
+      "language": "Python",
+      "category": "MCP & Tools",
+      "description": "Local code context for AI coding agents. Trace HTTP, gRPC and event dependencies across Git repos in one query. Works with Codex, Claude Code and MCP.",
+      "stars": 1388,
+      "stars_formatted": "1,388"
+    },
     {
       "date": "2026-12-25",
       "name": "browser-use/browser-use",
