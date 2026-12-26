@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T14:39:38Z",
+  "generated_at": "2026-12-26T19:54:52Z",
   "stats": {
-    "total_discoveries": 353,
-    "total_stars": 6343325,
-    "total_stars_formatted": "6,343,325",
+    "total_discoveries": 354,
+    "total_stars": 6344513,
+    "total_stars_formatted": "6,344,513",
     "categories_count": {
       "Agents": 214,
       "MCP & Tools": 21,
-      "LLM & Frameworks": 22,
+      "LLM & Frameworks": 23,
       "AI Tool": 35,
       "RAG & Search": 43,
       "Observability": 3,
@@ -16,9 +16,9 @@
     },
     "languages_count": {
       "Python": 202,
+      "JavaScript": 10,
       "HTML": 4,
       "TypeScript": 58,
-      "JavaScript": 9,
       "Markdown": 1,
       "Rust": 27,
       "Go": 19,
@@ -65,6 +65,16 @@
       "description": "Local code context for AI coding agents. Trace HTTP, gRPC and event dependencies across Git repos in one query. Works with Codex, Claude Code and MCP.",
       "stars": 1388,
       "stars_formatted": "1,388"
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Banan1cee/whale_girl",
+      "url": "https://github.com/Banan1cee/whale_girl",
+      "language": "JavaScript",
+      "category": "LLM & Frameworks",
+      "description": "鲸鲸 · 让 DeepSeek 用你的微信账号陪聊（Windows 桌面端 + WPF 启动器）。WeChat chat bot powered by DeepSeek/Qwen.",
+      "stars": 1188,
+      "stars_formatted": "1,188"
     },
     {
       "date": "2026-12-25",
