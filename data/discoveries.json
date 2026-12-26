@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T04:30:24Z",
+  "generated_at": "2026-12-26T14:39:38Z",
   "stats": {
-    "total_discoveries": 352,
-    "total_stars": 6335429,
-    "total_stars_formatted": "6,335,429",
+    "total_discoveries": 353,
+    "total_stars": 6343325,
+    "total_stars_formatted": "6,343,325",
     "categories_count": {
+      "Agents": 214,
       "MCP & Tools": 21,
-      "Agents": 213,
       "LLM & Frameworks": 22,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,7 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 201,
+      "Python": 202,
       "HTML": 4,
       "TypeScript": 58,
       "JavaScript": 9,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-26",
+      "name": "xerrors/Yuxi",
+      "url": "https://github.com/xerrors/Yuxi",
+      "language": "Python",
+      "category": "Agents",
+      "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows.",
+      "stars": 7896,
+      "stars_formatted": "7,896"
+    },
     {
       "date": "2026-12-26",
       "name": "study8677/repobrain",
