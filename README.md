@@ -11,7 +11,7 @@ Entries older than the newest 100 move to `archive/` on the 1st of each month. `
 
 <!-- FEATURED_START -->
 ### Project of the week
-The most popular discovery lately: **[headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom)**
+The most popular discovery lately: **[Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)**
 <!-- FEATURED_END -->
 
 ---
@@ -169,3 +169,4 @@ The most popular discovery lately: **[headroomlabs-ai/headroom](https://github.c
 | 2026-12-26 | [study8677/repobrain](https://github.com/study8677/repobrain) | Python | MCP & Tools | Local code context for AI coding agents. Trace HTTP, gRPC and event dependencies across Git repos in one query. Works with Codex, Claude Code and MCP. | ⭐ 1,388 |
 | 2026-12-26 | [xerrors/Yuxi](https://github.com/xerrors/Yuxi) | Python | Agents | 可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows. | ⭐ 7,896 |
 | 2026-12-26 | [Banan1cee/whale_girl](https://github.com/Banan1cee/whale_girl) | JavaScript | LLM & Frameworks | 鲸鲸 · 让 DeepSeek 用你的微信账号陪聊（Windows 桌面端 + WPF 启动器）。WeChat chat bot powered by DeepSeek/Qwen. | ⭐ 1,188 |
+| 2026-12-27 | [bethington/ghidra-mcp](https://github.com/bethington/ghidra-mcp) | Java | MCP & Tools | Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment. | ⭐ 6,579 |

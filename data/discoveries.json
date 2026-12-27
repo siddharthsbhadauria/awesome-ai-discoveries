@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T19:54:52Z",
+  "generated_at": "2026-12-27T04:12:04Z",
   "stats": {
-    "total_discoveries": 354,
-    "total_stars": 6344513,
-    "total_stars_formatted": "6,344,513",
+    "total_discoveries": 355,
+    "total_stars": 6351092,
+    "total_stars_formatted": "6,351,092",
     "categories_count": {
+      "MCP & Tools": 22,
       "Agents": 214,
-      "MCP & Tools": 21,
       "LLM & Frameworks": 23,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,6 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Java": 9,
       "Python": 202,
       "JavaScript": 10,
       "HTML": 4,
@@ -29,7 +30,6 @@
       "Swift": 2,
       "Lean": 2,
       "Kotlin": 1,
-      "Java": 8,
       "C": 1,
       "Clojure": 1,
       "Shell": 1
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-27",
+      "name": "bethington/ghidra-mcp",
+      "url": "https://github.com/bethington/ghidra-mcp",
+      "language": "Java",
+      "category": "MCP & Tools",
+      "description": "Ghidra MCP Server — 200+ MCP tools for AI-powered reverse engineering. GUI plugin + headless server, lazy tool loading, convention enforcement, batch operations, Ghidra Server integration, and Docker deployment.",
+      "stars": 6579,
+      "stars_formatted": "6,579"
+    },
     {
       "date": "2026-12-26",
       "name": "xerrors/Yuxi",
