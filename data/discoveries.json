@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T04:12:04Z",
+  "generated_at": "2026-12-27T15:01:34Z",
   "stats": {
-    "total_discoveries": 355,
-    "total_stars": 6351092,
-    "total_stars_formatted": "6,351,092",
+    "total_discoveries": 356,
+    "total_stars": 6382456,
+    "total_stars_formatted": "6,382,456",
     "categories_count": {
+      "Agents": 215,
       "MCP & Tools": 22,
-      "Agents": 214,
       "LLM & Frameworks": 23,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,8 +15,8 @@
       "Multimodal": 11
     },
     "languages_count": {
+      "Python": 203,
       "Java": 9,
-      "Python": 202,
       "JavaScript": 10,
       "HTML": 4,
       "TypeScript": 58,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-27",
+      "name": "assafelovic/gpt-researcher",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "language": "Python",
+      "category": "Agents",
+      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+      "stars": 31364,
+      "stars_formatted": "31,364"
+    },
     {
       "date": "2026-12-27",
       "name": "bethington/ghidra-mcp",
