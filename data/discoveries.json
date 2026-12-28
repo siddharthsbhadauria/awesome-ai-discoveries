@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-27T20:19:48Z",
+  "generated_at": "2026-12-28T04:40:54Z",
   "stats": {
-    "total_discoveries": 357,
-    "total_stars": 6383560,
-    "total_stars_formatted": "6,383,560",
+    "total_discoveries": 358,
+    "total_stars": 6453082,
+    "total_stars_formatted": "6,453,082",
     "categories_count": {
-      "Agents": 216,
+      "Agents": 217,
       "MCP & Tools": 22,
       "LLM & Frameworks": 23,
       "AI Tool": 35,
@@ -15,7 +15,7 @@
       "Multimodal": 11
     },
     "languages_count": {
-      "Python": 204,
+      "Python": 205,
       "Java": 9,
       "JavaScript": 10,
       "HTML": 4,
@@ -46,6 +46,16 @@
     "stars_formatted": "148,914"
   },
   "discoveries": [
+    {
+      "date": "2026-12-28",
+      "name": "HKUDS/DeepTutor",
+      "url": "https://github.com/HKUDS/DeepTutor",
+      "language": "Python",
+      "category": "Agents",
+      "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+      "stars": 69522,
+      "stars_formatted": "69,522"
+    },
     {
       "date": "2026-12-27",
       "name": "assafelovic/gpt-researcher",
