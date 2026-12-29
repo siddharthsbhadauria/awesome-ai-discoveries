@@ -175,3 +175,4 @@ The most popular discovery lately: **[Shubhamsaboo/awesome-llm-apps](https://git
 | 2026-12-28 | [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | Python | Agents | DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info | ⭐ 69,522 |
 | 2026-12-28 | [Env-Kit/envkit](https://github.com/Env-Kit/envkit) | Rust | MCP & Tools | Free local development environment for PHP, Laravel, WordPress and Node.js on Windows, macOS and Linux. A Laragon, XAMPP and Herd alternative with trusted .test HTTPS, multiple PHP versions, MySQL, PostgreSQL and Redis. No Docker. | ⭐ 782 |
 | 2026-12-29 | [datalab-to/marker](https://github.com/datalab-to/marker) | Python | Multimodal | Convert PDF to markdown + JSON quickly with high accuracy | ⭐ 41,368 |
+| 2026-12-29 | [mozilla-ai/any-llm](https://github.com/mozilla-ai/any-llm) | Python | LLM & Frameworks | Communicate with an LLM provider using a single interface | ⭐ 2,297 |

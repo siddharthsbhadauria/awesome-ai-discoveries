@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-29T05:51:11Z",
+  "generated_at": "2026-12-29T16:12:18Z",
   "stats": {
-    "total_discoveries": 360,
-    "total_stars": 6495232,
-    "total_stars_formatted": "6,495,232",
+    "total_discoveries": 361,
+    "total_stars": 6497529,
+    "total_stars_formatted": "6,497,529",
     "categories_count": {
       "Multimodal": 12,
+      "LLM & Frameworks": 24,
       "Agents": 217,
       "MCP & Tools": 23,
-      "LLM & Frameworks": 23,
       "AI Tool": 35,
       "RAG & Search": 43,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
-      "Python": 206,
+      "Python": 207,
       "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
@@ -55,6 +55,16 @@
       "description": "Convert PDF to markdown + JSON quickly with high accuracy",
       "stars": 41368,
       "stars_formatted": "41,368"
+    },
+    {
+      "date": "2026-12-29",
+      "name": "mozilla-ai/any-llm",
+      "url": "https://github.com/mozilla-ai/any-llm",
+      "language": "Python",
+      "category": "LLM & Frameworks",
+      "description": "Communicate with an LLM provider using a single interface",
+      "stars": 2297,
+      "stars_formatted": "2,297"
     },
     {
       "date": "2026-12-28",
