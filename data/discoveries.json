@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T04:51:47Z",
+  "generated_at": "2026-12-30T15:51:51Z",
   "stats": {
-    "total_discoveries": 362,
-    "total_stars": 6499642,
-    "total_stars_formatted": "6,499,642",
+    "total_discoveries": 363,
+    "total_stars": 6501703,
+    "total_stars_formatted": "6,501,703",
     "categories_count": {
       "Agents": 218,
+      "RAG & Search": 44,
       "Multimodal": 12,
       "LLM & Frameworks": 24,
       "MCP & Tools": 23,
       "AI Tool": 35,
-      "RAG & Search": 43,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
       "TypeScript": 59,
-      "Python": 207,
+      "Python": 208,
       "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
@@ -55,6 +55,16 @@
       "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
       "stars": 2113,
       "stars_formatted": "2,113"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "pykeen/pykeen",
+      "url": "https://github.com/pykeen/pykeen",
+      "language": "Python",
+      "category": "RAG & Search",
+      "description": "🤖 A Python library for learning and evaluating knowledge graph embeddings",
+      "stars": 2061,
+      "stars_formatted": "2,061"
     },
     {
       "date": "2026-12-29",

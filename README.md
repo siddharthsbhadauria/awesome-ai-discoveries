@@ -177,3 +177,4 @@ The most popular discovery lately: **[Shubhamsaboo/awesome-llm-apps](https://git
 | 2026-12-29 | [datalab-to/marker](https://github.com/datalab-to/marker) | Python | Multimodal | Convert PDF to markdown + JSON quickly with high accuracy | ⭐ 41,368 |
 | 2026-12-29 | [mozilla-ai/any-llm](https://github.com/mozilla-ai/any-llm) | Python | LLM & Frameworks | Communicate with an LLM provider using a single interface | ⭐ 2,297 |
 | 2026-12-30 | [infinitary-labs/infinitary-apps](https://github.com/infinitary-labs/infinitary-apps) | TypeScript | Agents | Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion. | ⭐ 2,113 |
+| 2026-12-30 | [pykeen/pykeen](https://github.com/pykeen/pykeen) | Python | RAG & Search | 🤖 A Python library for learning and evaluating knowledge graph embeddings | ⭐ 2,061 |
