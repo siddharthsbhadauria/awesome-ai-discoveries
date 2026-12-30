@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-30T15:51:51Z",
+  "generated_at": "2026-12-30T21:46:52Z",
   "stats": {
-    "total_discoveries": 363,
-    "total_stars": 6501703,
-    "total_stars_formatted": "6,501,703",
+    "total_discoveries": 364,
+    "total_stars": 6502214,
+    "total_stars_formatted": "6,502,214",
     "categories_count": {
       "Agents": 218,
       "RAG & Search": 44,
+      "MCP & Tools": 24,
       "Multimodal": 12,
       "LLM & Frameworks": 24,
-      "MCP & Tools": 23,
       "AI Tool": 35,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
       "TypeScript": 59,
-      "Python": 208,
+      "Python": 209,
       "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
@@ -65,6 +65,16 @@
       "description": "🤖 A Python library for learning and evaluating knowledge graph embeddings",
       "stars": 2061,
       "stars_formatted": "2,061"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "tolkonepiu/best-of-mcp-servers",
+      "url": "https://github.com/tolkonepiu/best-of-mcp-servers",
+      "language": "Python",
+      "category": "MCP & Tools",
+      "description": "🏆  A ranked list of MCP servers. Updated weekly.",
+      "stars": 511,
+      "stars_formatted": "511"
     },
     {
       "date": "2026-12-29",
