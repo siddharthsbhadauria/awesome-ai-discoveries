@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T16:12:18Z",
+  "generated_at": "2026-12-30T04:51:47Z",
   "stats": {
-    "total_discoveries": 361,
-    "total_stars": 6497529,
-    "total_stars_formatted": "6,497,529",
+    "total_discoveries": 362,
+    "total_stars": 6499642,
+    "total_stars_formatted": "6,499,642",
     "categories_count": {
+      "Agents": 218,
       "Multimodal": 12,
       "LLM & Frameworks": 24,
-      "Agents": 217,
       "MCP & Tools": 23,
       "AI Tool": 35,
       "RAG & Search": 43,
@@ -15,12 +15,12 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "TypeScript": 59,
       "Python": 207,
       "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
       "HTML": 4,
-      "TypeScript": 58,
       "Markdown": 1,
       "Go": 19,
       "PHP": 3,
@@ -36,16 +36,26 @@
     }
   },
   "featured": {
-    "date": "2026-12-22",
-    "name": "Shubhamsaboo/awesome-llm-apps",
-    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "date": "2026-12-25",
+    "name": "browser-use/browser-use",
+    "url": "https://github.com/browser-use/browser-use",
     "language": "Python",
     "category": "Agents",
-    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-    "stars": 148914,
-    "stars_formatted": "148,914"
+    "description": "Stealth browser infrastructure for AI agents.",
+    "stars": 124349,
+    "stars_formatted": "124,349"
   },
   "discoveries": [
+    {
+      "date": "2026-12-30",
+      "name": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.",
+      "stars": 2113,
+      "stars_formatted": "2,113"
+    },
     {
       "date": "2026-12-29",
       "name": "datalab-to/marker",
