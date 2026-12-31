@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-31T04:55:53Z",
+  "generated_at": "2026-12-31T15:57:22Z",
   "stats": {
-    "total_discoveries": 365,
-    "total_stars": 6512840,
-    "total_stars_formatted": "6,512,840",
+    "total_discoveries": 366,
+    "total_stars": 6514738,
+    "total_stars_formatted": "6,514,738",
     "categories_count": {
       "AI Tool": 36,
+      "LLM & Frameworks": 25,
       "Agents": 218,
       "RAG & Search": 44,
       "MCP & Tools": 24,
       "Multimodal": 12,
-      "LLM & Frameworks": 24,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
       "Go": 20,
-      "TypeScript": 59,
+      "TypeScript": 60,
       "Python": 209,
       "Rust": 28,
       "Java": 9,
@@ -55,6 +55,16 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "stars": 10626,
       "stars_formatted": "10,626"
+    },
+    {
+      "date": "2026-12-31",
+      "name": "delibae/claude-prism",
+      "url": "https://github.com/delibae/claude-prism",
+      "language": "TypeScript",
+      "category": "LLM & Frameworks",
+      "description": "An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally.",
+      "stars": 1898,
+      "stars_formatted": "1,898"
     },
     {
       "date": "2026-12-30",
