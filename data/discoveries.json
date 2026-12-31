@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T15:57:22Z",
+  "generated_at": "2026-12-31T21:44:32Z",
   "stats": {
-    "total_discoveries": 366,
-    "total_stars": 6514738,
-    "total_stars_formatted": "6,514,738",
+    "total_discoveries": 367,
+    "total_stars": 6538633,
+    "total_stars_formatted": "6,538,633",
     "categories_count": {
+      "LLM & Frameworks": 26,
       "AI Tool": 36,
-      "LLM & Frameworks": 25,
       "Agents": 218,
       "RAG & Search": 44,
       "MCP & Tools": 24,
@@ -15,9 +15,9 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "Python": 210,
       "Go": 20,
       "TypeScript": 60,
-      "Python": 209,
       "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
@@ -46,6 +46,16 @@
     "stars_formatted": "124,349"
   },
   "discoveries": [
+    {
+      "date": "2026-12-31",
+      "name": "lukasmasuch/best-of-ml-python",
+      "url": "https://github.com/lukasmasuch/best-of-ml-python",
+      "language": "Python",
+      "category": "LLM & Frameworks",
+      "description": "🏆 A ranked list of awesome machine learning Python libraries. Updated weekly.",
+      "stars": 23895,
+      "stars_formatted": "23,895"
+    },
     {
       "date": "2026-12-31",
       "name": "CarterPerez-dev/Cybersecurity-Projects",
