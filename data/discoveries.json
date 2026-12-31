@@ -1,20 +1,21 @@
 {
-  "generated_at": "2026-12-30T21:46:52Z",
+  "generated_at": "2026-12-31T04:55:53Z",
   "stats": {
-    "total_discoveries": 364,
-    "total_stars": 6502214,
-    "total_stars_formatted": "6,502,214",
+    "total_discoveries": 365,
+    "total_stars": 6512840,
+    "total_stars_formatted": "6,512,840",
     "categories_count": {
+      "AI Tool": 36,
       "Agents": 218,
       "RAG & Search": 44,
       "MCP & Tools": 24,
       "Multimodal": 12,
       "LLM & Frameworks": 24,
-      "AI Tool": 35,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
+      "Go": 20,
       "TypeScript": 59,
       "Python": 209,
       "Rust": 28,
@@ -22,7 +23,6 @@
       "JavaScript": 10,
       "HTML": 4,
       "Markdown": 1,
-      "Go": 19,
       "PHP": 3,
       "Ruby": 2,
       "Jupyter Notebook": 4,
@@ -46,6 +46,16 @@
     "stars_formatted": "124,349"
   },
   "discoveries": [
+    {
+      "date": "2026-12-31",
+      "name": "CarterPerez-dev/Cybersecurity-Projects",
+      "url": "https://github.com/CarterPerez-dev/Cybersecurity-Projects",
+      "language": "Go",
+      "category": "AI Tool",
+      "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
+      "stars": 10626,
+      "stars_formatted": "10,626"
+    },
     {
       "date": "2026-12-30",
       "name": "infinitary-labs/infinitary-apps",
