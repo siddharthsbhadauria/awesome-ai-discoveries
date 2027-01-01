@@ -118,3 +118,4 @@ The most popular discovery lately: **[Shubhamsaboo/awesome-llm-apps](https://git
 | 2026-12-31 | [delibae/claude-prism](https://github.com/delibae/claude-prism) | TypeScript | LLM & Frameworks | An offline-first scientific writing workspace powered by Claude. LaTeX + Python + 100+ scientific skills all running locally. | ⭐ 1,898 |
 | 2026-12-31 | [lukasmasuch/best-of-ml-python](https://github.com/lukasmasuch/best-of-ml-python) | Python | LLM & Frameworks | 🏆 A ranked list of awesome machine learning Python libraries. Updated weekly. | ⭐ 23,895 |
 | 2027-01-01 | [AgentWorkforce/relay](https://github.com/AgentWorkforce/relay) | Rust | Agents | Infrastructure for coding agents | ⭐ 1,233 |
+| 2027-01-01 | [microsoft/FLAML](https://github.com/microsoft/FLAML) | Jupyter Notebook | AI Tool | A fast library for AutoML and tuning. Join our Discord: https://discord.gg/Cppx2vSPVP. | ⭐ 4,448 |

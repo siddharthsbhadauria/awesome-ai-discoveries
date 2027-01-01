@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-01T05:16:21Z",
+  "generated_at": "2027-01-01T16:20:08Z",
   "stats": {
-    "total_discoveries": 368,
-    "total_stars": 6539866,
-    "total_stars_formatted": "6,539,866",
+    "total_discoveries": 369,
+    "total_stars": 6544314,
+    "total_stars_formatted": "6,544,314",
     "categories_count": {
+      "AI Tool": 37,
       "Agents": 219,
       "LLM & Frameworks": 26,
-      "AI Tool": 36,
       "RAG & Search": 44,
       "MCP & Tools": 24,
       "Multimodal": 12,
@@ -15,6 +15,7 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "Jupyter Notebook": 5,
       "Rust": 29,
       "Python": 210,
       "Go": 20,
@@ -25,7 +26,6 @@
       "Markdown": 1,
       "PHP": 3,
       "Ruby": 2,
-      "Jupyter Notebook": 4,
       "C++": 8,
       "Swift": 2,
       "Lean": 2,
@@ -46,6 +46,16 @@
     "stars_formatted": "124,349"
   },
   "discoveries": [
+    {
+      "date": "2027-01-01",
+      "name": "microsoft/FLAML",
+      "url": "https://github.com/microsoft/FLAML",
+      "language": "Jupyter Notebook",
+      "category": "AI Tool",
+      "description": "A fast library for AutoML and tuning. Join our Discord: https://discord.gg/Cppx2vSPVP.",
+      "stars": 4448,
+      "stars_formatted": "4,448"
+    },
     {
       "date": "2027-01-01",
       "name": "AgentWorkforce/relay",
