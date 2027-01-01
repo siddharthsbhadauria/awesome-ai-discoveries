@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T21:44:32Z",
+  "generated_at": "2027-01-01T05:16:21Z",
   "stats": {
-    "total_discoveries": 367,
-    "total_stars": 6538633,
-    "total_stars_formatted": "6,538,633",
+    "total_discoveries": 368,
+    "total_stars": 6539866,
+    "total_stars_formatted": "6,539,866",
     "categories_count": {
+      "Agents": 219,
       "LLM & Frameworks": 26,
       "AI Tool": 36,
-      "Agents": 218,
       "RAG & Search": 44,
       "MCP & Tools": 24,
       "Multimodal": 12,
@@ -15,10 +15,10 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "Rust": 29,
       "Python": 210,
       "Go": 20,
       "TypeScript": 60,
-      "Rust": 28,
       "Java": 9,
       "JavaScript": 10,
       "HTML": 4,
@@ -46,6 +46,16 @@
     "stars_formatted": "124,349"
   },
   "discoveries": [
+    {
+      "date": "2027-01-01",
+      "name": "AgentWorkforce/relay",
+      "url": "https://github.com/AgentWorkforce/relay",
+      "language": "Rust",
+      "category": "Agents",
+      "description": "Infrastructure for coding agents",
+      "stars": 1233,
+      "stars_formatted": "1,233"
+    },
     {
       "date": "2026-12-31",
       "name": "lukasmasuch/best-of-ml-python",
