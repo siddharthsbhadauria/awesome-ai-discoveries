@@ -120,3 +120,4 @@ The most popular discovery lately: **[Shubhamsaboo/awesome-llm-apps](https://git
 | 2027-01-01 | [AgentWorkforce/relay](https://github.com/AgentWorkforce/relay) | Rust | Agents | Infrastructure for coding agents | ⭐ 1,233 |
 | 2027-01-01 | [microsoft/FLAML](https://github.com/microsoft/FLAML) | Jupyter Notebook | AI Tool | A fast library for AutoML and tuning. Join our Discord: https://discord.gg/Cppx2vSPVP. | ⭐ 4,448 |
 | 2027-01-02 | [weiwill88/Local_Pdf_Chat_RAG](https://github.com/weiwill88/Local_Pdf_Chat_RAG) | Python | RAG & Search | Transparent Python RAG reference with FAISS + BM25 hybrid retrieval, reranking, Gradio UI, and FastAPI. | ⭐ 964 |
+| 2027-01-02 | [LodyAI/Lody](https://github.com/LodyAI/Lody) | TypeScript | Agents | Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing. | ⭐ 2,367 |

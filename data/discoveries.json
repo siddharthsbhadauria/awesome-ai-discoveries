@@ -1,13 +1,13 @@
 {
-  "generated_at": "2027-01-02T04:46:17Z",
+  "generated_at": "2027-01-02T15:02:33Z",
   "stats": {
-    "total_discoveries": 370,
-    "total_stars": 6545278,
-    "total_stars_formatted": "6,545,278",
+    "total_discoveries": 371,
+    "total_stars": 6547645,
+    "total_stars_formatted": "6,547,645",
     "categories_count": {
+      "Agents": 220,
       "RAG & Search": 45,
       "AI Tool": 37,
-      "Agents": 219,
       "LLM & Frameworks": 26,
       "MCP & Tools": 24,
       "Multimodal": 12,
@@ -15,11 +15,11 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "TypeScript": 61,
       "Python": 211,
       "Jupyter Notebook": 5,
       "Rust": 29,
       "Go": 20,
-      "TypeScript": 60,
       "Java": 9,
       "JavaScript": 10,
       "HTML": 4,
@@ -46,6 +46,16 @@
     "stars_formatted": "69,522"
   },
   "discoveries": [
+    {
+      "date": "2027-01-02",
+      "name": "LodyAI/Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "language": "TypeScript",
+      "category": "Agents",
+      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
+      "stars": 2367,
+      "stars_formatted": "2,367"
+    },
     {
       "date": "2027-01-02",
       "name": "weiwill88/Local_Pdf_Chat_RAG",
