@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-01T16:20:08Z",
+  "generated_at": "2027-01-02T04:46:17Z",
   "stats": {
-    "total_discoveries": 369,
-    "total_stars": 6544314,
-    "total_stars_formatted": "6,544,314",
+    "total_discoveries": 370,
+    "total_stars": 6545278,
+    "total_stars_formatted": "6,545,278",
     "categories_count": {
+      "RAG & Search": 45,
       "AI Tool": 37,
       "Agents": 219,
       "LLM & Frameworks": 26,
-      "RAG & Search": 44,
       "MCP & Tools": 24,
       "Multimodal": 12,
       "Observability": 3,
       "Vector DB": 4
     },
     "languages_count": {
+      "Python": 211,
       "Jupyter Notebook": 5,
       "Rust": 29,
-      "Python": 210,
       "Go": 20,
       "TypeScript": 60,
       "Java": 9,
@@ -36,16 +36,26 @@
     }
   },
   "featured": {
-    "date": "2026-12-25",
-    "name": "browser-use/browser-use",
-    "url": "https://github.com/browser-use/browser-use",
+    "date": "2026-12-28",
+    "name": "HKUDS/DeepTutor",
+    "url": "https://github.com/HKUDS/DeepTutor",
     "language": "Python",
     "category": "Agents",
-    "description": "Stealth browser infrastructure for AI agents.",
-    "stars": 124349,
-    "stars_formatted": "124,349"
+    "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info",
+    "stars": 69522,
+    "stars_formatted": "69,522"
   },
   "discoveries": [
+    {
+      "date": "2027-01-02",
+      "name": "weiwill88/Local_Pdf_Chat_RAG",
+      "url": "https://github.com/weiwill88/Local_Pdf_Chat_RAG",
+      "language": "Python",
+      "category": "RAG & Search",
+      "description": "Transparent Python RAG reference with FAISS + BM25 hybrid retrieval, reranking, Gradio UI, and FastAPI.",
+      "stars": 964,
+      "stars_formatted": "964"
+    },
     {
       "date": "2027-01-01",
       "name": "microsoft/FLAML",
