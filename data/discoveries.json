@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-02T15:02:33Z",
+  "generated_at": "2027-01-02T20:28:53Z",
   "stats": {
-    "total_discoveries": 371,
-    "total_stars": 6547645,
-    "total_stars_formatted": "6,547,645",
+    "total_discoveries": 372,
+    "total_stars": 6556934,
+    "total_stars_formatted": "6,556,934",
     "categories_count": {
-      "Agents": 220,
+      "Agents": 221,
       "RAG & Search": 45,
       "AI Tool": 37,
       "LLM & Frameworks": 26,
@@ -15,6 +15,7 @@
       "Vector DB": 4
     },
     "languages_count": {
+      "C++": 9,
       "TypeScript": 61,
       "Python": 211,
       "Jupyter Notebook": 5,
@@ -26,7 +27,6 @@
       "Markdown": 1,
       "PHP": 3,
       "Ruby": 2,
-      "C++": 8,
       "Swift": 2,
       "Lean": 2,
       "Kotlin": 1,
@@ -46,6 +46,16 @@
     "stars_formatted": "69,522"
   },
   "discoveries": [
+    {
+      "date": "2027-01-02",
+      "name": "activeloopai/deeplake",
+      "url": "https://github.com/activeloopai/deeplake",
+      "language": "C++",
+      "category": "Agents",
+      "description": "Deeplake is AI Data Runtime for Agents. It provides serverless postgres with a multimodal datalake, enabling scalable retrieval and training.",
+      "stars": 9289,
+      "stars_formatted": "9,289"
+    },
     {
       "date": "2027-01-02",
       "name": "LodyAI/Lody",
